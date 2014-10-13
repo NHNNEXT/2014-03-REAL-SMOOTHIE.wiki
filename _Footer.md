@@ -1,2 +1,3 @@
-***
-Welcome to the 2014-03-REAL-PIPEBATTLE wiki!
+'''
+HELLO, 2014-03-REAL-PIPEBATTLE wiki!
+'''
