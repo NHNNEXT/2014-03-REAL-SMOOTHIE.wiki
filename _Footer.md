@@ -1,2 +1,2 @@
 Welcome to the 2014-03-REAL-PIPEBATTLE wiki!
-<button>hi</button>
+<button type="button">Click Me!</button>
