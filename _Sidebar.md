@@ -7,7 +7,7 @@
 
 ### 팀활동
 - [[Team Time Table | Team Time Table]]
-
+- [[팀원칙 | 팀원칙]]
 ### 스터디
 - [[vert.x | vertx 스터디]]
 - [[cocos2d | cocos2d js 스터디]]
