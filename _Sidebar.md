@@ -10,8 +10,8 @@
 - [[서버정보 | 서버정보]]
 
 ### 팀활동
-- [[Team Time Table | Team Time Table]]
 - [[팀원칙 | 팀원칙]]
+- [[Team Time Table | Team Time Table]]
 
 ### 스터디
 - [[vert.x | vertx 스터디]]
