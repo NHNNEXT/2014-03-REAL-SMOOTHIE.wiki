@@ -9,5 +9,5 @@
 - [[Team Time Table | Team Time Table]]
 
 ### 스터디
-- [[vert.x | vert.x]]
+- [[vert.x | vertx 스터디]]
 - [[cocos | cocos]]
