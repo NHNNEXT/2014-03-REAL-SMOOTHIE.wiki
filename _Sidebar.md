@@ -10,4 +10,4 @@
 
 ### 스터디
 - [[vert.x | vertx 스터디]]
-- [[cocos | cocos]]
+- [[cocos2d | cocos2d js 스터디]]
