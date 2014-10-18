@@ -16,3 +16,6 @@
 ### 스터디
 - [[vert.x | vertx 스터디]]
 - [[cocos2d | cocos2d js 스터디]]
+
+### 회고
+- [[2014.10.17 | 2013.10.17-Retrospect]]
