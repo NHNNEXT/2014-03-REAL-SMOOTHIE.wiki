@@ -1,8 +1,1 @@
-* [[기획서 | 기획서]]
-*  [[회의록 / 회고 | 회의록]]
-
-***
-
-* 스터디
-  * [[vertx 스터디 | vertx 스터디]]
-  * [[cocos2d-js 스터디 | cocos2d-js 스터디]]
+![REAL_SMOOTHIE](http://www.gimmesomeoven.com/wp-content/uploads/2013/01/rainbow-smoothies.jpg)
