@@ -5,6 +5,12 @@
 
 [Cocos2d-JS tutorial 2: Hello World Cocos2d-JS](http://cocos2d-x.org/docs/tutorial/framework/html5/parkour-game-with-javascript-v3.0/chapter2/en)
 
-참고 블로그
+[Cocos2d-JS Tutorial 3: Make Your First Game Scene](http://cocos2d-x.org/docs/tutorial/framework/html5/parkour-game-with-javascript-v3.0/chapter3/en)
+
+[Cocos2d-JS Tutorial 4: Design and Make Your Gameplay Scene](http://cocos2d-x.org/docs/tutorial/framework/html5/parkour-game-with-javascript-v3.0/chapter4/en)
+
+[Cocos2d-JS Tutorial 5: Let the Player Run Animations](http://cocos2d-x.org/docs/tutorial/framework/html5/parkour-game-with-javascript-v3.0/chapter5/en)
+
+### 참고 블로그
 http://injakaun.tistory.com/category/Cocos2d-x
 http://injakaun.blog.me
