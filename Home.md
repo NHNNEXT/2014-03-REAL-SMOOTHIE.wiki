@@ -1,1 +1,1 @@
-![REAL_SMOOTHIE](http://www.gimmesomeoven.com/wp-content/uploads/2013/01/rainbow-smoothies.jpg)
+![REAL_SMOOTHIE](https://github.com/NHNNEXT/2014-03-REAL-SMOOTHIE/blob/master/client/res/rainbow-smoothies.jpg)
