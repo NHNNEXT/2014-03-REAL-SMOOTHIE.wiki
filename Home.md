@@ -1,1 +1,1 @@
-![REAL_SMOOTHIE](https://github.com/NHNNEXT/2014-03-REAL-SMOOTHIE/blob/master/client/res/rainbow-smoothies.jpg)
+![REAL_SMOOTHIE](https://github.com/NHNNEXT/2014-03-REAL-SMOOTHIE/blob/master/plain/res/rainbow-smoothies.jpg)
