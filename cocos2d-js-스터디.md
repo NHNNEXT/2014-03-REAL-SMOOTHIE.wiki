@@ -4,4 +4,4 @@
 * [Cocos2d-JS - API Documentation](http://www.cocos2d-x.org/reference/html5-js/V3.0/index.html) : API 레퍼런스 문서
 * network 관련 예제
   * cocos2d-js-v3.0/samples/js-tests/src/ExtensionsTest/NetworkTest
-* [cocos2d-x 포코팡 류 게임만들기!!=](http://horns.tistory.com/4) : 포코팡 같은 게임을 만드는 튜터리얼. 실무자가 아니라 Best Practice는 아닌것으로 보이나. 참고할 만한 수준인 튜터리얼로 보임.
+* [cocos2d-x 포코팡 류 게임만들기!!](http://horns.tistory.com/4) : 포코팡 같은 게임을 만드는 튜터리얼. 실무자가 아니라 Best Practice는 아닌것으로 보이나. 참고할 만한 수준인 튜터리얼로 보임.
