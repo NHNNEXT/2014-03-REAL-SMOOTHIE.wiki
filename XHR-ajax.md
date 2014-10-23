@@ -10,8 +10,9 @@ GET: function (config) {
 		this._exec(config);
 	}
 ```
-
+```
 config = { "medthod":
+```
   - POST
 
 ### Private Method
