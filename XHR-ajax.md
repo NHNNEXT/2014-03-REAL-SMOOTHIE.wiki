@@ -1,5 +1,5 @@
 ### Private Instance
-  - _ajaxInstance :  싱글톤을 위한 인스턴스
+  - _ajaxInstance :  Ajax 객체의 싱글톤을 위한 인스턴스
   - _request : cc.loader.getXMLHttpRequest() 한번만 부르기위한 인스턴스
 
 ### Public Methed
