@@ -10,9 +10,6 @@ GET: function (config) {
 		this._exec(config);
 	}
 ```
-```
-config.medthod - request의 메소드 값
-```
   - POST : POST 방식의 응답요청 처리
 ```
 POST: function (config) {
