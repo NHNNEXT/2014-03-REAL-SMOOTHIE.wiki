@@ -1,6 +1,6 @@
 ### Private Instance
-  - _ajaxInstance
-  - _request
+  - _ajaxInstance :  싱글톤을 위한 인스턴스
+  - _request : cc.loader.getXMLHttpRequest() 한번만 부르기위한 인스턴스
 
 ### Public Methed
   - GET : GET 방식의 응답요청 처리
