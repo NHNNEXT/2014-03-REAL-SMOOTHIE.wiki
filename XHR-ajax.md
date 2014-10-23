@@ -4,12 +4,12 @@
 
 ### Public Methed
   - GET
-    '''
+    ```
 GET: function (config) {
 		config.method = "GET";
 		this._exec(config);
 	}
-    '''
+    ```
   - POST
 
 ### Private Method
