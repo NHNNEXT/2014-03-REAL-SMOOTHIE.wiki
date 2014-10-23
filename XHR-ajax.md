@@ -2,6 +2,10 @@
   - _ajaxInstance
   - _request
 
+### Public Methed
+  - GET
+  - POST
+
 ### Private Method
   - ctor
   - _init
@@ -11,6 +15,4 @@
   - _exec
   - getInstance
 
-### Public Methed
-  - GET
-  - POST
+
