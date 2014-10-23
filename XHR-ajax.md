@@ -2,6 +2,18 @@
   - _ajaxInstance :  Ajax 객체의 싱글톤을 위한 인스턴스
 
 ### Public Methed
+  - getInstance : Ajax 객체를 싱글톤으로 사용하기 위한 메소드
+```
+Ajax.getInstance = function () {
+	if (!this._ajaxInstance) {
+		this._ajaxInstance = new Ajax();
+		return this._ajaxInstance;
+	} else {
+		return this._ajaxInstance;
+	}
+	return null;
+};
+```
   - GET : GET 방식의 응답요청 처리
 ```
 GET: function (config) {
@@ -68,16 +80,4 @@ POST: function (config) {
 
 		request.send(data);
 	}
-```
-  - getInstance : Ajax 객체를 싱글톤으로 사용하기 위한 메소드
-```
-Ajax.getInstance = function () {
-	if (!this._ajaxInstance) {
-		this._ajaxInstance = new Ajax();
-		return this._ajaxInstance;
-	} else {
-		return this._ajaxInstance;
-	}
-	return null;
-};
 ```
