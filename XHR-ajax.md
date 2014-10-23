@@ -36,7 +36,8 @@ POST: function (config) {
 		}
 	}
 ```
-  - _exec
+  - _exec : request를 보내고 응답을 받아서 _responseData에게 보낸다.
+    - url / method / callback / data / headerObj
 ```
 	_exec : function (config) {
 		var method = config.method,
@@ -46,11 +47,11 @@ POST: function (config) {
 		data = config.data || null;
 		
 		if (url == undefined) {
+			cc.log("undefined url");
 			return;
 		}
 		
 		var request = cc.loader.getXMLHttpRequest();
-		
 		if (request == undefined) {
 			cc.log("Unable to create request");
 			return;
@@ -65,15 +66,6 @@ POST: function (config) {
 			}.bind(this);
 		}
 
-
-		if (headerObj !== undefined) {
-			for (var header in headerObj) {
-				var content = headerObj[header];
-				request.setRequestHeader(header, content);
-			}
-		}
-
-		// send
 		request.send(data);
 	}
 ```
