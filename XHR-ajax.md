@@ -4,6 +4,7 @@
 
 ### Public Methed
   - GET
+     GET 방식의 응답요청 처리
 ```
 GET: function (config) {
 		config.method = "GET";
