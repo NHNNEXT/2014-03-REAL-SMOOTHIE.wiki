@@ -26,4 +26,4 @@
 - SERVER
   - 
 - CLINET
-  - [[XHR | XHR]]
+  - [[XHR ajax | XHR ajax]]
