@@ -11,7 +11,7 @@ GET: function (config) {
 	}
 ```
 ```
-config = { "medthod":
+config.medthod - request의 메소드 값
 ```
   - POST
 
