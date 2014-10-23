@@ -37,5 +37,44 @@ POST: function (config) {
 	}
 ```
   - _exec
-  - getInstance
+```
+	_exec : function (config) {
+		var method = config.method,
+		headerObj = config.headers || null,
+		url = config.url,
+		callback = config.callback;
+		data = config.data || null;
+		
+		if (url == undefined) {
+			return;
+		}
+		
+		var request = cc.loader.getXMLHttpRequest();
+		
+		if (request == undefined) {
+			cc.log("Unable to create request");
+			return;
+		}
+		
+		var request = cc.loader.getXMLHttpRequest();
+		request.open(method, url, true);
+		
+		if (callback !== undefined) {
+			request.onreadystatechange = function () {
+				this._responseData(request, callback);
+			}.bind(this);
+		}
 
+
+		if (headerObj !== undefined) {
+			for (var header in headerObj) {
+				var content = headerObj[header];
+				request.setRequestHeader(header, content);
+			}
+		}
+
+		// send
+		request.send(data);
+	}
+```
+  - getInstance
