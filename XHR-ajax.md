@@ -22,12 +22,16 @@ POST: function (config) {
 ```
 
 ### Private Method
-  - ctor
+  - ctor : 생성자, 아직 딱히 하는일 없음
+```
+	ctor:function(){
+		//this._super();	
+	},
+```
   - _init
   - _responseData
   - _error
   - _load
   - _exec
   - getInstance
-
 
