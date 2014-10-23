@@ -69,4 +69,15 @@ POST: function (config) {
 		request.send(data);
 	}
 ```
-  - getInstance
+  - getInstance : Ajax 객체를 싱글톤으로 사용하기 위한 메소드
+```
+Ajax.getInstance = function () {
+	if (!this._ajaxInstance) {
+		this._ajaxInstance = new Ajax();
+		return this._ajaxInstance;
+	} else {
+		return this._ajaxInstance;
+	}
+	return null;
+};
+```
