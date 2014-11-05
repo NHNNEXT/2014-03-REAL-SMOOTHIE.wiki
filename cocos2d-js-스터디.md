@@ -6,3 +6,4 @@
   * cocos2d-js-v3.0/samples/js-tests/src/ExtensionsTest/NetworkTest
 * [cocos2d-x 포코팡 류 게임만들기!!](http://horns.tistory.com/4) : 포코팡 같은 게임을 만드는 튜터리얼. 실무자가 아니라 Best Practice는 아닌것으로 보이나. 참고할 만한 수준인 튜터리얼로 보임.
 * [Cocos2d-x 의 기본구조](http://choicocos.blogspot.kr/2013/08/cocos2d-x.html) : 기본 객체들인 CCNode, CCDirector, CCScene, CCLayer, CCSprite, CCAction 에 대한 설명이 잘 되어있다.
+* GameArchitecture(Entity Component System)  - [링크 및 자료](https://drive.google.com/file/d/0B0QWiqWi3LLdYXp6QTNMMXNnMVU/view?usp=sharing)
