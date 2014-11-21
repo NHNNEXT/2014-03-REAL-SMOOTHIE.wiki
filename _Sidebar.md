@@ -23,10 +23,7 @@
 ### 팀활동
 - [[팀원칙 | 팀원칙]]
 - [[Team Time Table | Team Time Table]]
-
-### 스터디
-- [[vert.x | vertx 스터디]]
-- [[cocos2d | cocos2d js 스터디]]
+- [[스터디]]
 
 ### Custom API
   - [[XHR ajax | XHR ajax]]
