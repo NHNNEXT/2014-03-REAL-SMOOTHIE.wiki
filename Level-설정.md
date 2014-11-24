@@ -1,1 +1,1 @@
-![레벨 설정 회의 결과](https://www.dropbox.com/s/ovjmirwe3z8bqml/IMG_0104.JPG)
+![레벨 설정 회의 결과](https://dl-web.dropbox.com/get/IMG_0104.JPG?_subject_uid=94677098&w=AAB0KHnUcmVF1LhfG0tzQ2WdV82-HjlNpdUGEk3wytwSAg)
